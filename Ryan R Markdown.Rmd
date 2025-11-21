@@ -1,0 +1,31 @@
+---
+title: "Ryan's R Markdown"
+output: html_document
+date: "2025-11-21"
+---
+
+## R Markdown
+
+```{r}
+library(datasets)
+data(mtcars)
+summary(mtcars)
+```
+
+A R Markdown is a embedded R code that can produce html, PDFs, and word documents to make files, reports, or projects. It knits a Rmd file and the code is executed through that.This is great because this allows all your code results in a single html, word, or pdf file. Creating headers, text, and information to format a document.
+
+Latex Math Equation
+$\sum_{i=1}^{n} x_i$
+$\prod_{i=1}^{n} x_i$
+
+
+Generating scatter plot of the data set
+```{r}
+plot(x = mtcars$wt, y = mtcars$mpg,
+    main = "Car Weight vs MPG",
+    xlab = "Weight (1000 lbs)",
+    ylab = "Miles Per Gallon",
+    col = "red",
+    pch = 15)
+
+```
